@@ -96,3 +96,7 @@ Mobile apps are included in the Pro plan only.
 - Email: support@zipprr.com
 
 Explore the full [Zipprr Car Rental Script](https://zipprr.com/car-rental-script/) overview or browse [all Zipprr products](https://zipprr.com/products/).
+
+## Related Zipprr Products
+
+- [Bolt Clone](https://github.com/monacgo/zipprr-bolt-clone): white label taxi app script with AI dispatch ([product page](https://zipprr.com/bolt-clone/))
